@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-11-29T06:35:45.784Z",
+  "syncedAt": "2026-11-29T20:11:49.588Z",
   "sources": {
     "github": "live",
     "youtube": "live",
-    "steam": "live"
+    "steam": "snapshot"
   },
   "github": {
     "login": "ShadyFyrix",
@@ -118,7 +118,7 @@
         "url": "https://www.youtube.com/watch?v=TbNRdSJjFoI",
         "thumbnail": "https://i1.ytimg.com/vi/TbNRdSJjFoI/hqdefault.jpg",
         "publishedAt": "2026-08-09T15:16:23+00:00",
-        "views": 114
+        "views": 116
       },
       {
         "videoId": "YTc1n1audQU",
@@ -126,7 +126,7 @@
         "url": "https://www.youtube.com/watch?v=YTc1n1audQU",
         "thumbnail": "https://i2.ytimg.com/vi/YTc1n1audQU/hqdefault.jpg",
         "publishedAt": "2025-12-06T23:13:13+00:00",
-        "views": 2433
+        "views": 2434
       },
       {
         "videoId": "LIeknrWCPWs",
