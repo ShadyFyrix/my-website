@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T06:42:22.696Z",
+  "syncedAt": "2026-12-04T07:39:08.620Z",
   "sources": {
     "github": "live",
     "youtube": "live",
@@ -10,11 +10,20 @@
     "name": "LucVanSon",
     "url": "https://github.com/ShadyFyrix",
     "avatarUrl": "https://avatars.githubusercontent.com/u/172558065?v=4",
-    "publicRepos": 16,
+    "publicRepos": 17,
     "followers": 0,
     "following": 0,
     "updatedAt": "2026-11-27T16:38:52Z",
     "repos": [
+      {
+        "name": "Control-Your-Star",
+        "description": "",
+        "language": "Java",
+        "stars": 0,
+        "forks": 0,
+        "updatedAt": "2026-12-04T05:55:26Z",
+        "url": "https://github.com/ShadyFyrix/Control-Your-Star"
+      },
       {
         "name": "my-website",
         "description": "",
@@ -77,15 +86,6 @@
         "forks": 0,
         "updatedAt": "2026-03-09T16:11:49Z",
         "url": "https://github.com/ShadyFyrix/K23CNT3-LucVanSon-2310900087-DHNT"
-      },
-      {
-        "name": "K23CNT3-LucVanSon-2310900087-TTC--PRJ3",
-        "description": "",
-        "language": "Code",
-        "stars": 0,
-        "forks": 0,
-        "updatedAt": "2025-10-20T13:17:37Z",
-        "url": "https://github.com/ShadyFyrix/K23CNT3-LucVanSon-2310900087-TTC--PRJ3"
       }
     ]
   },
@@ -96,7 +96,7 @@
     "url": "https://www.youtube.com/@BetterCallShady",
     "subscribers": 752,
     "subscribersText": "752",
-    "videoCount": 104,
+    "videoCount": 105,
     "joinedYear": 2019,
     "featuredVideo": {
       "title": "PULLING MUELSYSE AND HO'OLHEYAK | Arknights",
@@ -104,6 +104,14 @@
       "url": "https://www.youtube.com/@BetterCallShady"
     },
     "videos": [
+      {
+        "videoId": "grSON_KJfaQ",
+        "title": "Control Your Star — 3D Orbital Command Console Addon | Minecraft 1.20.1 (Shooting Star)",
+        "url": "https://www.youtube.com/watch?v=grSON_KJfaQ",
+        "thumbnail": "https://i4.ytimg.com/vi/grSON_KJfaQ/hqdefault.jpg",
+        "publishedAt": "2026-12-03T20:32:21+00:00",
+        "views": 13
+      },
       {
         "videoId": "VFC8b5MUwGU",
         "title": "Tai nạn ở bình nguyên vô vọng 💀",
@@ -143,14 +151,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/FB5GJ1oj1lY/hqdefault.jpg",
         "publishedAt": "2025-09-17T05:20:39+00:00",
         "views": 1362
-      },
-      {
-        "videoId": "DdqFp38-yXg",
-        "title": "No Yu For You",
-        "url": "https://www.youtube.com/watch?v=DdqFp38-yXg",
-        "thumbnail": "https://i1.ytimg.com/vi/DdqFp38-yXg/hqdefault.jpg",
-        "publishedAt": "2025-07-21T18:01:48+00:00",
-        "views": 72
       }
     ]
   },
