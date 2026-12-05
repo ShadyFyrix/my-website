@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T20:32:18.135Z",
+  "syncedAt": "2026-12-05T06:54:09.693Z",
   "sources": {
     "github": "live",
     "youtube": "live",
@@ -96,7 +96,7 @@
     "url": "https://www.youtube.com/@BetterCallShady",
     "subscribers": 752,
     "subscribersText": "752",
-    "videoCount": 104,
+    "videoCount": 105,
     "joinedYear": 2019,
     "featuredVideo": {
       "title": "PULLING MUELSYSE AND HO'OLHEYAK | Arknights",
@@ -110,7 +110,7 @@
         "url": "https://www.youtube.com/watch?v=grSON_KJfaQ",
         "thumbnail": "https://i4.ytimg.com/vi/grSON_KJfaQ/hqdefault.jpg",
         "publishedAt": "2026-12-03T20:32:21+00:00",
-        "views": 41
+        "views": 54
       },
       {
         "videoId": "VFC8b5MUwGU",
@@ -158,7 +158,7 @@
     "profileName": "ShadyFyrixVN",
     "realName": "Lục Văn Sơn",
     "url": "https://steamcommunity.com/id/BetterCallShady/",
-    "onlineState": "offline",
+    "onlineState": "online",
     "onlineCode": 0,
     "currentGame": null,
     "level": 9,
