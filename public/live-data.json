@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T20:18:52.893Z",
+  "syncedAt": "2026-12-10T13:51:51.161Z",
   "sources": {
     "github": "live",
     "youtube": "live",
@@ -13,7 +13,7 @@
     "publicRepos": 17,
     "followers": 0,
     "following": 0,
-    "updatedAt": "2026-11-27T16:38:52Z",
+    "updatedAt": "2026-12-10T02:41:34Z",
     "repos": [
       {
         "name": "Control-Your-Star",
@@ -110,7 +110,7 @@
         "url": "https://www.youtube.com/watch?v=grSON_KJfaQ",
         "thumbnail": "https://i4.ytimg.com/vi/grSON_KJfaQ/hqdefault.jpg",
         "publishedAt": "2026-12-03T20:32:21+00:00",
-        "views": 123
+        "views": 125
       },
       {
         "videoId": "VFC8b5MUwGU",
@@ -134,7 +134,7 @@
         "url": "https://www.youtube.com/watch?v=YTc1n1audQU",
         "thumbnail": "https://i2.ytimg.com/vi/YTc1n1audQU/hqdefault.jpg",
         "publishedAt": "2025-12-06T23:13:13+00:00",
-        "views": 2436
+        "views": 2437
       },
       {
         "videoId": "LIeknrWCPWs",
