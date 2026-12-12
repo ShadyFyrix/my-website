@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-11T09:00:48.552Z",
+  "syncedAt": "2026-12-12T05:32:13.966Z",
   "sources": {
     "github": "live",
-    "youtube": "live",
+    "youtube": "snapshot",
     "steam": "snapshot"
   },
   "github": {
