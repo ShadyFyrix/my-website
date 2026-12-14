@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-13T12:36:15.183Z",
+  "syncedAt": "2026-12-14T07:32:04.250Z",
   "sources": {
     "github": "live",
     "youtube": "live",
-    "steam": "live"
+    "steam": "snapshot"
   },
   "github": {
     "login": "ShadyFyrix",
@@ -96,7 +96,7 @@
     "url": "https://www.youtube.com/@BetterCallShady",
     "subscribers": 752,
     "subscribersText": "752",
-    "videoCount": 104,
+    "videoCount": 105,
     "joinedYear": 2019,
     "featuredVideo": {
       "title": "PULLING MUELSYSE AND HO'OLHEYAK | Arknights",
@@ -110,7 +110,7 @@
         "url": "https://www.youtube.com/watch?v=grSON_KJfaQ",
         "thumbnail": "https://i4.ytimg.com/vi/grSON_KJfaQ/hqdefault.jpg",
         "publishedAt": "2026-12-03T20:32:21+00:00",
-        "views": 145
+        "views": 150
       },
       {
         "videoId": "VFC8b5MUwGU",
