@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T09:49:52.971Z",
+  "syncedAt": "2026-12-16T05:44:24.711Z",
   "sources": {
     "github": "live",
     "youtube": "live",
@@ -96,7 +96,7 @@
     "url": "https://www.youtube.com/@BetterCallShady",
     "subscribers": 752,
     "subscribersText": "752",
-    "videoCount": 104,
+    "videoCount": 105,
     "joinedYear": 2019,
     "featuredVideo": {
       "title": "PULLING MUELSYSE AND HO'OLHEYAK | Arknights",
@@ -105,36 +105,20 @@
     },
     "videos": [
       {
-        "videoId": "grSON_KJfaQ",
-        "title": "Control Your Star — 3D Orbital Command Console Addon | Minecraft 1.20.1 (Shooting Star)",
-        "url": "https://www.youtube.com/watch?v=grSON_KJfaQ",
-        "thumbnail": "https://i4.ytimg.com/vi/grSON_KJfaQ/hqdefault.jpg",
-        "publishedAt": "2026-12-03T20:32:21+00:00",
-        "views": 153
-      },
-      {
         "videoId": "VFC8b5MUwGU",
-        "title": "Tai nạn ở bình nguyên vô vọng 💀",
+        "title": "Tai nạn ở bình nguyên vô vọng",
         "url": "https://www.youtube.com/watch?v=VFC8b5MUwGU",
         "thumbnail": "https://i3.ytimg.com/vi/VFC8b5MUwGU/hqdefault.jpg",
         "publishedAt": "2026-09-06T20:28:49+00:00",
-        "views": 67
-      },
-      {
-        "videoId": "TbNRdSJjFoI",
-        "title": "Mommy, I want milk 🍼🍼",
-        "url": "https://www.youtube.com/watch?v=TbNRdSJjFoI",
-        "thumbnail": "https://i1.ytimg.com/vi/TbNRdSJjFoI/hqdefault.jpg",
-        "publishedAt": "2026-08-09T15:16:23+00:00",
-        "views": 116
+        "views": 62
       },
       {
         "videoId": "YTc1n1audQU",
-        "title": "Raul Double Jumpuaaa Sever 🗣️🗣️🔥🔥🔥",
+        "title": "Raul Double Jumpuaaa Sever",
         "url": "https://www.youtube.com/watch?v=YTc1n1audQU",
         "thumbnail": "https://i2.ytimg.com/vi/YTc1n1audQU/hqdefault.jpg",
         "publishedAt": "2025-12-06T23:13:13+00:00",
-        "views": 2437
+        "views": 2433
       },
       {
         "videoId": "LIeknrWCPWs",
