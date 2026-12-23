@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-23T13:24:48.503Z",
+  "syncedAt": "2026-12-23T22:42:15.778Z",
   "sources": {
     "github": "live",
     "youtube": "live",
-    "steam": "snapshot"
+    "steam": "live"
   },
   "github": {
     "login": "ShadyFyrix",
@@ -118,7 +118,7 @@
         "url": "https://www.youtube.com/watch?v=grSON_KJfaQ",
         "thumbnail": "https://i4.ytimg.com/vi/grSON_KJfaQ/hqdefault.jpg",
         "publishedAt": "2026-12-03T20:32:21+00:00",
-        "views": 171
+        "views": 173
       },
       {
         "videoId": "VFC8b5MUwGU",
@@ -158,7 +158,7 @@
     "profileName": "ShadyFyrixVN",
     "realName": "Lục Văn Sơn",
     "url": "https://steamcommunity.com/id/BetterCallShady/",
-    "onlineState": "online",
+    "onlineState": "offline",
     "onlineCode": 0,
     "currentGame": null,
     "level": 9,
