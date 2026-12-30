@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-30T05:39:40.511Z",
+  "syncedAt": "2026-12-30T13:53:54.277Z",
   "sources": {
     "github": "live",
-    "youtube": "snapshot",
-    "steam": "live"
+    "youtube": "live",
+    "steam": "snapshot"
   },
   "github": {
     "login": "ShadyFyrix",
@@ -110,7 +110,7 @@
         "url": "https://www.youtube.com/watch?v=O_3fwUYlXAg",
         "thumbnail": "https://i4.ytimg.com/vi/O_3fwUYlXAg/hqdefault.jpg",
         "publishedAt": "2026-12-19T18:42:06+00:00",
-        "views": 45
+        "views": 46
       },
       {
         "videoId": "grSON_KJfaQ",
