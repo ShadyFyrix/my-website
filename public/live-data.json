@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-31T05:41:37.844Z",
+  "syncedAt": "2026-12-31T14:07:37.470Z",
   "sources": {
     "github": "live",
-    "youtube": "snapshot",
-    "steam": "live"
+    "youtube": "live",
+    "steam": "snapshot"
   },
   "github": {
     "login": "ShadyFyrix",
