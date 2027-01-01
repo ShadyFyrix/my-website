@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2027-01-01T05:59:49.120Z",
+  "syncedAt": "2027-01-01T14:51:05.461Z",
   "sources": {
     "github": "live",
-    "youtube": "snapshot",
-    "steam": "snapshot"
+    "youtube": "live",
+    "steam": "live"
   },
   "github": {
     "login": "ShadyFyrix",
@@ -158,7 +158,7 @@
     "profileName": "ShadyFyrixVN",
     "realName": "Lục Văn Sơn",
     "url": "https://steamcommunity.com/id/BetterCallShady/",
-    "onlineState": "offline",
+    "onlineState": "in-game",
     "onlineCode": 0,
     "currentGame": null,
     "level": 9,
